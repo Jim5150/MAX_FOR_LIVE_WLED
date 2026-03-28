@@ -16,3 +16,5 @@ So changing the midi notes should change the preset , this works on midi inputs 
 
 At the moment this is set to 16 presets but you can edit the http2.js file to increase this 
 just change this line :   const maxPreset = 16;  // number of presets you want
+
+HAVE FUN !! 
